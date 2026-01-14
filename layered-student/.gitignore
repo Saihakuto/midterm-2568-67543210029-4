@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+
+# Database files (ห้ามส่งขึ้น GitHub ตามเกณฑ์)
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+npm-debug.log*
