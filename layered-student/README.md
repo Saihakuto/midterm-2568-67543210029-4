@@ -35,7 +35,7 @@
 
 ## 🚀 How to Run
 
-```bash
+
 # 1. Clone repository
 git clone [your-repo-url]
 
@@ -47,27 +47,42 @@ npm start
 
 # 4. Test API
 # Open browser: http://localhost:3000
-\`\`\`
 
 ## 📝 API Endpoints
 ## 1. Get /api/students
+
+<img width="843" height="977" alt="Screenshot 2569-01-13 at 20 12 31" src="https://github.com/user-attachments/assets/4ec9fd75-deb6-43d4-964b-61f9c2c2d4d6" />
 
 
 
 ## 2. GET /api/students/:id
 
+<img width="853" height="640" alt="Screenshot 2569-01-13 at 19 38 00" src="https://github.com/user-attachments/assets/7cb4a8bc-dfa9-41bb-a830-9032cde621ec" />
 
+## 3. POST /api/students
+
+<img width="850" height="646" alt="Screenshot 2569-01-13 at 19 39 28" src="https://github.com/user-attachments/assets/a5d76667-8ac2-4cb7-bb7f-09f2d8d128ea" />
 
 ## 4. PUT /api/students/:id
 
+<img width="850" height="637" alt="Screenshot 2569-01-13 at 19 49 40" src="https://github.com/user-attachments/assets/c4824ec7-e713-4d2a-bac2-abfe28cc9a76" />
 
 
 ## 5. PATCH /api/students/:id/gpa
 
+<img width="852" height="639" alt="Screenshot 2569-01-13 at 19 55 59" src="https://github.com/user-attachments/assets/9b5459d7-9e6d-4555-a776-43af90c8ec25" />
 
 
 ## 6. PATCH /api/students/:id/status
 
+<img width="845" height="641" alt="Screenshot 2569-01-13 at 19 57 16" src="https://github.com/user-attachments/assets/ca516b11-8940-4eae-bf6d-90aa8fa63847" />
 
 
 ## 7. DELETE /api/students/:id
+
+<img width="840" height="590" alt="Screenshot 2569-01-13 at 20 14 49" src="https://github.com/user-attachments/assets/e71777c2-049e-4754-9202-26146930e357" />
+
+
+<img width="1464" height="849" alt="Screenshot 2569-01-13 at 20 47 25" src="https://github.com/user-attachments/assets/1e38c08d-475d-44ac-a8d4-8cb47f6c07dd" />
+
+
